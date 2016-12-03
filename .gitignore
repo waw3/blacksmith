@@ -2,3 +2,5 @@
 composer.lock
 .php_cs.cache
 /vendor/
+config.bat
+node_modules
